@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masuk - Ruang Kata</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="login">
+<header>
+  <div class="menu"><span></span><span></span><span></span></div>
+  <a class="logo serif" href="02_jelajahi_desktop.html">Ruang Kata<small>YOUR LITERARY SPACE</small></a>
+  <div class="welcome"><small>SELAMAT DATANG DI RUANG KATA</small><b>Temukan cerita berikutnya.</b></div>
+  <div class="search-top">⌕ <input id="searchTop" type="search" placeholder="Cari novel atau penulis..."></div>
+  <a class="btn top" href="07_login_desktop.html">Masuk</a>
+</header>
+<div class="wrap">
+  <div class="card">
+    <div class="brand serif">Ruang Kata</div>
+    <div class="kicker">SELAMAT DATANG KEMBALI</div>
+    <h1 class="serif">Masuk ke ruang ceritamu.</h1>
+    <form id="loginForm" action="02_jelajahi_desktop.html" novalidate>
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="nama@email.com">
+      <label for="pw">Kata sandi</label>
+      <input id="pw" type="password" value="password123">
+      <p class="form-message" id="formMessage" hidden></p>
+      <button class="btn" type="submit">Masuk</button>
+      <a class="reg" href="08_register_desktop.html">Belum punya akun? Daftar sekarang</a>
+    </form>
+    <hr>
+    <div class="demo">Akses demo</div>
+    <div class="roles">
+      <button type="button" data-demo="penulis">Penulis</button> ·
+      <button type="button" data-demo="editor">Editor</button> ·
+      <button type="button" data-demo="penerbit">Penerbit</button>
+    </div>
+    <div class="note">Role dikenali dari akun yang digunakan.</div>
+    <div class="foot">Prototipe lokal untuk demonstrasi desain.</div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

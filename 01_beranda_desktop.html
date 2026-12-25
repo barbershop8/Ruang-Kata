@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda - Ruang Kata</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style-01-03.css">
+<script src="script-01-03.js" defer></script>
+</head>
+<body>
+<header class="top">
+<button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer">☰</button>
+<a class="brand" href="01_beranda_desktop.html">Ruang Kata<small>YOUR LITERARY SPACE</small></a>
+<div class="welcome"><small>SELAMAT DATANG DI RUANG KATA</small><strong id="greeting">Temukan cerita berikutnya.</strong></div>
+<input type="search" id="search" placeholder="⌕ Cari novel atau penulis..." aria-label="Cari novel atau penulis">
+<a class="btn" id="authBtn" href="07_login_desktop.html">Masuk</a>
+<nav class="drawer" id="drawer" aria-label="Menu utama" hidden>
+<a href="01_beranda_desktop.html">Beranda</a><a href="02_jelajahi_desktop.html">Jelajahi Cerita</a><a href="03_reader_desktop.html">Baca Cerita</a><a href="04_writing_studio_desktop.html">Writing Studio</a><a href="06_direktori_penerbit_desktop.html">Direktori Penerbit</a><a href="09-forum-lomba.html#forum">Forum Penulis</a><a href="09-forum-lomba.html#lomba">Lomba Menulis</a>
+</nav>
+</header>
+<main class="home">
+<div class="content">
+<p class="eyebrow">READ · WRITE · CONNECT</p>
+<section class="hero" aria-labelledby="heroTitle">
+<div><p class="eyebrow">RUMAH BAGI CERITA YANG INGIN DIBAGIKAN</p><h1 id="heroTitle">Temukan Cerita,<br>Temukan Dunia.</h1>
+<p class="lead">Rumah bagi cerita yang ingin dibagikan, ide yang ingin diperdebatkan, dan penulis yang ingin berkembang.</p>
+<a class="btn" href="02_jelajahi_desktop.html">Jelajahi Cerita</a> <a class="btn light" href="07_login_desktop.html">Mulai Menulis</a></div>
+<div class="art" aria-hidden="true"><span>RUANG<br>KATA</span></div>
+</section>
+<section aria-labelledby="novelTitle">
+<p class="eyebrow">DIPILIH UNTUKMU</p>
+<div class="row"><h2 id="novelTitle">Novel Pilihan</h2><a href="02_jelajahi_desktop.html">Jelajahi semua</a></div>
+<div class="books">
+<article class="book" data-search="Senja Terakhir A. Nara Drama"><a href="03_reader_desktop.html"><div class="cover a"><h3>Senja Terakhir</h3><small>A. Nara</small></div><b>Senja Terakhir</b><small>A. Nara · Drama</small></a></article>
+<article class="book" data-search="Di Balik Hujan Kirana Putri Romansa"><a href="02_jelajahi_desktop.html?cari=Di%20Balik%20Hujan"><div class="cover b"><h3>Di Balik Hujan</h3><small>Kirana Putri</small></div><b>Di Balik Hujan</b><small>Kirana Putri · Romansa</small></a></article>
+<article class="book" data-search="Dunia Kedua R. Mahesa Fantasi"><a href="02_jelajahi_desktop.html?cari=Dunia%20Kedua"><div class="cover c"><h3>Dunia Kedua</h3><small>R. Mahesa</small></div><b>Dunia Kedua</b><small>R. Mahesa · Fantasi</small></a></article>
+</div>
+<p id="empty" role="status" hidden>Tidak ada novel yang cocok. Tekan Enter untuk mencari di katalog.</p>
+</section>
+</div>
+<aside aria-label="Komunitas dan catatan">
+<section class="box"><p class="eyebrow">KOMUNITAS AKTIF</p><h3>Temukan ruangmu</h3>
+<ul>
+<li><i aria-hidden="true">✦</i><span><b>Philosophers Buddies</b><small>Filsafat &amp; makna cerita</small></span></li>
+<li><i aria-hidden="true">✎</i><span><b>Writers' Corner</b><small>Proses kreatif &amp; bedah naskah</small></span></li>
+<li><i aria-hidden="true">✧</i><span><b>Fantasy Forge</b><small>Worldbuilding &amp; fantasi</small></span></li>
+<li><i aria-hidden="true">♡</i><span><b>Romansa &amp; Rasa</b><small>Relasi &amp; kisah emosional</small></span></li>
+</ul><a href="09-forum-lomba.html#forum">Lihat semua komunitas</a></section>
+<section class="box quote"><p class="eyebrow">CATATAN HARI INI</p><blockquote>“Setiap cerita punya dunia. Setiap penulis punya suara.”</blockquote><small>Ruang Kata</small></section>
+</aside>
+</main>
+</body>
+</html>

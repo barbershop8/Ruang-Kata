@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Forum penulis dan informasi lomba menulis Ruang Kata.">
+  <title>Ruang Kata - Forum dan Lomba</title>
+  <link rel="stylesheet" href="style nipah.css">
+  <link rel="stylesheet" href="style-09.css">
+  <script src="script-09.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+<a class="brand" href="09-forum-lomba.html">Ruang Kata<span>.</span></a>
+<p class="side-label">YOUR LITERARY SPACE</p>
+<nav aria-label="Navigasi utama">
+<a href="09-forum-lomba.html#forum" class="active" aria-current="page">☷ Forum Penulis</a>
+<a href="09-forum-lomba.html#lomba">✧ Lomba Menulis</a>
+<a href="04_writing_studio_desktop.html#studio">✎ Tulis &amp; Koreksi</a>
+<a href="05-panel-editor.html#editor">✓ Panel Editor</a>
+</nav>
+<div class="side-bottom">
+<p class="quote">“Setiap cerita punya dunia. Setiap penulis punya suara.”</p>
+<div class="user"><span class="avatar">RK</span><div><b>Pembaca</b><small>Anggota Ruang Kata</small></div></div>
+</div>
+</aside>
+    <main class="main">
+      <header class="topbar">
+        <div><small>SELAMAT DATANG DI RUANG KATA</small><strong>Literary Community</strong></div>
+        <span class="top-tag">Literary Community</span>
+      </header>
+      <div id="page-09" class="rk-page rk-page--09">
+<section class="page-section" id="forum">
+<div class="heading-row">
+<div>
+<p class="eyebrow">IDE BERTEMU IDE</p>
+<h1>Forum Penulis</h1>
+<p class="muted">Pilih ruang diskusi yang paling dekat dengan minatmu.</p>
+</div>
+<button class="button" id="newTopicButton">＋ Buat topik</button>
+</div>
+<div class="community-grid">
+<button class="community-card" data-community="all"><span>✦</span><b>Semua Diskusi</b><small>Lihat semua topik</small></button>
+<button class="community-card" data-community="philosophers"><span>◈</span><b>Philosophers Buddies</b><small>Filsafat dan makna cerita</small></button>
+<button class="community-card" data-community="writers"><span>✎</span><b>Writers' Corner</b><small>Proses dan teknik menulis</small></button>
+<button class="community-card" data-community="fantasy"><span>✧</span><b>Fantasy Forge</b><small>Dunia dan cerita fantasi</small></button>
+<button class="community-card" data-community="romance"><span>♡</span><b>Romansa &amp; Rasa</b><small>Kisah dan relasi karakter</small></button>
+</div>
+<div class="forum-toolbar">
+<div><h2 id="forumHeading">Semua diskusi</h2><p class="muted">Pertukaran pikiran dimulai dari rasa ingin tahu.</p></div>
+<select aria-label="Filter komunitas" id="communityFilter">
+<option value="all">Semua komunitas</option>
+<option value="philosophers">Philosophers Buddies</option>
+<option value="writers">Writers' Corner</option>
+<option value="fantasy">Fantasy Forge</option>
+<option value="romance">Romansa &amp; Rasa</option>
+</select>
+</div>
+<form class="form-card" hidden="" id="topicForm">
+<h3>Mulai diskusi baru</h3>
+<label for="topicCommunity">Komunitas</label>
+<select id="topicCommunity">
+<option value="philosophers">Philosophers Buddies</option>
+<option value="writers">Writers' Corner</option>
+<option value="fantasy">Fantasy Forge</option>
+<option value="romance">Romansa &amp; Rasa</option>
+</select>
+<label for="topicTitle">Judul topik</label>
+<input id="topicTitle" maxlength="110" placeholder="Apa yang ingin kamu diskusikan?" required=""/>
+<label for="topicBody">Isi diskusi</label>
+<textarea id="topicBody" placeholder="Ceritakan pertanyaan atau pendapatmu..." required="" rows="4"></textarea>
+<div class="form-actions"><button class="button button-light" id="cancelTopic" type="button">Batal</button><button class="button">Terbitkan topik</button></div>
+</form>
+<div class="topic-list" id="topicList"></div>
+<div class="form-card" hidden="" id="topicDetail">
+<button class="text-button" id="backTopics">← Kembali ke diskusi</button>
+<div id="detailContent"></div>
+<div id="replyList"></div>
+<form id="replyForm">
+<label for="replyText">Balas diskusi</label>
+<textarea id="replyText" placeholder="Tambahkan pemikiranmu..." required="" rows="3"></textarea>
+<button class="button button-small">Kirim balasan</button>
+</form>
+</div>
+</section>
+<section class="page-section" id="lomba">
+<div class="section-heading">
+<p class="eyebrow">PANGGUNG KARYA</p>
+<h1>Lomba Menulis</h1>
+<p class="muted">Ikuti tantangan menulis dari komunitas Ruang Kata dan kirimkan karyamu.</p>
+</div>
+<div class="contest-note">
+<p>Daftar berikut berisi lomba internal Ruang Kata. Kamu juga bisa mengusulkan informasi lomba lain untuk ditinjau.</p>
+<button class="button button-outline button-small" id="showSuggestion">＋ Usulkan lomba dari Instagram</button>
+</div>
+<form class="form-card" hidden="" id="suggestionForm">
+<h3>Usulkan lomba</h3>
+<label for="suggestionTitle">Nama lomba</label><input id="suggestionTitle" required=""/>
+<label for="suggestionLink">Tautan Instagram</label><input id="suggestionLink" placeholder="https://www.instagram.com/..." required="" type="url"/>
+<label for="suggestionInfo">Informasi lomba</label><textarea id="suggestionInfo" required="" rows="3"></textarea>
+<div class="form-actions"><button class="button button-light" id="cancelSuggestion" type="button">Batal</button><button class="button">Kirim usulan</button></div>
+</form>
+<div class="contest-grid" id="contestList">
+<article class="contest-card"><span class="contest-type">FIKSI PENDEK</span><h3>Cerita 1.000 Kata</h3><p>Ciptakan cerita pendek yang utuh dan berkesan dalam batas 1.000 kata.</p><div class="contest-meta"><span>⏱ 30 November 2026</span><span>Tema bebas</span></div><button class="button button-small join-contest" data-contest="Cerita 1.000 Kata">Ikuti lomba</button></article>
+<article class="contest-card"><span class="contest-type">NOVEL MINI</span><h3>Dunia dalam Tiga Bab</h3><p>Bangun dunia, tokoh, dan konflik yang membuat pembaca ingin lanjut.</p><div class="contest-meta"><span>⏱ 15 Desember 2026</span><span>Fantasi atau fiksi spekulatif</span></div><button class="button button-small join-contest" data-contest="Dunia dalam Tiga Bab">Ikuti lomba</button></article>
+<article class="contest-card"><span class="contest-type">PROSA REFLEKTIF</span><h3>Surat untuk Diri di Masa Depan</h3><p>Tulis surat tentang diri, waktu, refleksi, dan pertumbuhan.</p><div class="contest-meta"><span>⏱ 20 Desember 2026</span><span>500–1.500 kata</span></div><button class="button button-small join-contest" data-contest="Surat untuk Diri di Masa Depan">Ikuti lomba</button></article>
+</div>
+<div class="form-card entry-form" hidden="" id="entryForm">
+<h3 id="entryTitle">Pendaftaran lomba</h3>
+<form id="contestEntryForm">
+<label for="participantName">Nama penulis</label><input id="participantName" required=""/>
+<label for="workTitle">Judul karya</label><input id="workTitle" required=""/>
+<label for="workText">Naskah karya</label><textarea id="workText" required="" rows="8"></textarea>
+<p class="field-help" id="wordCount">0 kata</p>
+<div class="form-actions"><button class="button button-light" id="cancelEntry" type="button">Batal</button><button class="button">Kirim pendaftaran demo</button></div>
+</form>
+</div>
+<div class="my-contests"><h2>Lomba yang Kuikuti</h2><div id="myEntries"><p class="muted">Belum ada pendaftaran lomba.</p></div></div>
+</section>
+</div>
+    </main>
+  </div>
+</body>
+</html>

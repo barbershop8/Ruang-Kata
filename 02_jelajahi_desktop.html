@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jelajahi Ruang Kata</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="menu"><span></span><span></span><span></span></div>
+  <a class="logo serif" href="02_jelajahi_desktop.html">Ruang Kata<small>YOUR LITERARY SPACE</small></a>
+  <div class="welcome"><small>SELAMAT DATANG DI RUANG KATA</small><b>Temukan cerita berikutnya.</b></div>
+  <div class="search-top">⌕ <input id="searchTop" type="search" placeholder="Cari novel atau penulis..."></div>
+  <a class="btn top" href="07_login_desktop.html">Masuk</a>
+</header>
+<main>
+  <div class="kicker">KATALOG CERITA</div>
+  <h1 class="serif">Jelajahi Ruang Kata</h1>
+  <p class="sub">Temukan bacaan baru dari berbagai dunia dan suara penulis.</p>
+  <div class="search">⌕ <input id="searchMain" type="search" placeholder="Cari judul, penulis, atau genre..."></div>
+  <div class="chips">
+    <button class="chip on" type="button" data-genre="Semua">Semua</button>
+    <button class="chip" type="button" data-genre="Romansa">Romansa</button>
+    <button class="chip" type="button" data-genre="Fantasi">Fantasi</button>
+    <button class="chip" type="button" data-genre="Misteri">Misteri</button>
+    <button class="chip" type="button" data-genre="Drama">Drama</button>
+    <button class="chip" type="button" data-genre="Petualangan">Petualangan</button>
+    <button class="chip" type="button" data-genre="Fiksi ilmiah">Fiksi ilmiah</button>
+    <button class="chip" type="button" data-genre="Horor">Horor</button>
+  </div>
+  <div class="grid" id="bookGrid"></div>
+  <p class="empty" id="emptyBooks" hidden>Buku tidak ditemukan. Coba kata kunci atau genre lain.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

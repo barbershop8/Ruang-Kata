@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Writing Studio Ruang Kata untuk menulis, menyunting, dan mengirim naskah novel.">
+  <title>Ruang Kata - Writing Studio</title>
+  <link rel="stylesheet" href="style nipah.css">
+  <link rel="stylesheet" href="style-04.css">
+  <script src="script-04.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+<a class="brand" href="09-forum-lomba.html">Ruang Kata<span>.</span></a>
+<p class="side-label">YOUR LITERARY SPACE</p>
+<nav aria-label="Navigasi utama">
+<a href="09-forum-lomba.html#forum">☷ Forum Penulis</a>
+<a href="09-forum-lomba.html#lomba">✧ Lomba Menulis</a>
+<a href="04_writing_studio_desktop.html#studio" class="active" aria-current="page">✎ Tulis &amp; Koreksi</a>
+<a href="05-panel-editor.html#editor">✓ Panel Editor</a>
+</nav>
+<div class="side-bottom">
+<p class="quote">“Setiap cerita punya dunia. Setiap penulis punya suara.”</p>
+<div class="user"><span class="avatar">WK</span><div><b>Penulis Demo</b><small>Writing Studio</small></div></div>
+</div>
+</aside>
+    <main class="main">
+      <header class="topbar">
+        <div><small>WRITING STUDIO</small><strong>Penulis Demo · Mode lokal</strong></div>
+        <span class="top-tag">Penulis Demo · Mode lokal</span>
+      </header>
+      <div id="page-04" class="rk-page rk-page--04">
+<section class="page-section" id="studio">
+<div class="heading-row studio-heading">
+<div>
+<p class="eyebrow">01 / RUANG KREATIF</p>
+<h1>Tulis &amp; Koreksi</h1>
+<p class="muted">Tempat naskah dirapikan sebelum menghadap pembaca dan editor.</p>
+</div>
+<span class="studio-mark">✎</span>
+</div>
+<div class="studio-note">
+<strong>Alur karya:</strong> lengkapi informasi novel, tulis naskah per bab, periksa pola ejaan dan tanda baca, lalu simpan draf atau kirim ke editor.
+        </div>
+<form class="writer-form" id="novelForm">
+<section aria-labelledby="workInfoTitle" class="form-section-block">
+<div class="form-section-title">
+<div><p class="eyebrow">01 / DETAIL KARYA</p><h2 id="workInfoTitle">Informasi Novel</h2></div>
+<span class="soft-tag">Manuscript details</span>
+</div>
+<div class="form-grid">
+<div class="field field-wide">
+<label for="novelTitle">Judul novel</label>
+<input id="novelTitle" maxlength="100" placeholder="Contoh: Senja di Padang yang Tandus" required=""/>
+</div>
+<div class="field">
+<label for="novelGenre">Genre</label>
+<select id="novelGenre" required="">
+<option value="Drama">Drama</option>
+<option value="Romansa">Romansa</option>
+<option value="Fantasi">Fantasi</option>
+<option value="Misteri">Misteri</option>
+<option value="Petualangan">Petualangan</option>
+<option value="Fiksi ilmiah">Fiksi ilmiah</option>
+<option value="Horor">Horor</option>
+</select>
+</div>
+<div class="field">
+<label for="penName">Nama pena</label>
+<input id="penName" maxlength="60" placeholder="Nama penulis" required=""/>
+</div>
+<div class="field field-wide">
+<label for="novelSynopsis">Sinopsis lengkap</label>
+<textarea id="novelSynopsis" maxlength="20000" placeholder="Ceritakan latar, tokoh, konflik, dan arah cerita..." required="" rows="5"></textarea>
+<small class="field-help">Sinopsis mendukung teks panjang hingga 20.000 karakter.</small>
+</div>
+<div class="field field-wide">
+<label for="coverFileInput">Unggah sampul dari perangkat (opsional)</label>
+<input accept="image/png,image/jpeg,image/webp" id="coverFileInput" type="file"/>
+<small class="field-help">JPG, PNG, atau WebP maksimal 8 MB. Gunakan sampul portrait mendekati rasio 2:3 (minimal 300 × 450 piksel).</small>
+<label for="coverUrl">Atau gunakan tautan sampul</label>
+<input id="coverUrl" placeholder="https://..." type="url"/>
+<div class="cover-preview-wrap">
+<img alt="Pratinjau sampul novel" hidden="" id="coverPreview"/>
+<span id="coverPreviewMessage">Pratinjau sampul akan tampil di sini.</span>
+</div>
+</div>
+</div>
+</section>
+<section aria-labelledby="manuscriptTitle" class="form-section-block editor-section">
+<div class="form-section-title">
+<div><p class="eyebrow">02 / RUANG MENULIS</p><h2 id="manuscriptTitle">Editor Naskah</h2><p class="muted small">Tulis naskah dalam beberapa bab. Gunakan toolbar untuk memformat teks seperti pada pengolah kata.</p></div>
+<span class="soft-tag">Writing workspace</span>
+</div>
+<div class="chapter-bar">
+<label for="writerChapterSelect">Bab yang sedang diedit</label>
+<select aria-label="Pilih bab" id="writerChapterSelect"></select>
+<button class="button button-outline button-small" id="addChapterButton" type="button">＋ Tambah Bab</button>
+<button class="text-button danger-text" id="removeChapterButton" type="button">Hapus bab</button>
+</div>
+<div class="field">
+<label for="chapterTitleInput">Judul bab</label>
+<input id="chapterTitleInput" maxlength="120" placeholder="Contoh: Debu di Ambang Pintu" required=""/>
+</div>
+<div aria-label="Pemformatan naskah" class="editor-toolbar" role="toolbar">
+<button data-command="bold" title="Tebal" type="button"><strong>B</strong></button>
+<button data-command="italic" title="Miring" type="button"><em>I</em></button>
+<button data-command="underline" title="Garis bawah" type="button"><u>U</u></button>
+<span class="toolbar-divider"></span>
+<button data-command="insertUnorderedList" title="Daftar berpoin" type="button">• Daftar</button>
+<button data-command="undo" title="Urungkan" type="button">↶</button>
+<button data-command="redo" title="Ulangi" type="button">↷</button>
+<button id="insertChapterImageButton" title="Sisipkan ilustrasi" type="button">＋ Gambar</button>
+<input accept="image/png,image/jpeg,image/webp" hidden="" id="chapterImageInput" type="file"/>
+<span class="toolbar-spacer"></span>
+<span aria-live="polite" class="word-count" id="wordCount">0 kata · 0 karakter</span>
+</div>
+<div aria-label="Isi naskah bab" aria-multiline="true" class="chapter-editor" contenteditable="true" data-placeholder="Mulai menulis di sini. Pisahkan paragraf dengan menekan Enter dua kali..." id="chapterEditor" lang="id" role="textbox" spellcheck="true"></div>
+<p class="field-help">Perubahan pada bab aktif disimpan ke memori halaman. Tekan <strong>Simpan Draf</strong> untuk menyimpannya di browser.</p>
+</section>
+<section aria-labelledby="proofreadTitle" class="proofread-panel">
+<div class="proofread-heading">
+<div><p class="eyebrow">03 / BANTUAN BAHASA</p><h2 id="proofreadTitle">Periksa Naskah</h2></div>
+<span class="soft-tag">Beta</span>
+</div>
+<p class="muted small">Pemeriksaan ini mengenali beberapa pola spasi, tanda baca, kata tidak baku yang umum, dan kemungkinan penulisan kata depan. Hasilnya berupa saran awal, bukan pengganti penyuntingan atau pemeriksa bahasa lengkap.</p>
+<div class="proofread-actions">
+<button class="button button-outline button-small" id="checkWritingButton" type="button">Periksa naskah</button>
+<button class="button button-outline button-small" id="quickFixButton" type="button">Rapikan spasi &amp; tanda baca</button>
+</div>
+<p class="field-help">Rujukan lanjutan: <a href="https://kbbi.kemendikdasmen.go.id/" rel="noopener noreferrer" target="_blank">KBBI VI Daring</a> dan <a href="https://ejaan.kemendikdasmen.go.id/" rel="noopener noreferrer" target="_blank">pedoman EYD</a>. Daftar pemeriksaan lokal di halaman ini terbatas.</p>
+<div aria-live="polite" class="proofreading-results" id="proofreadingResults"><p class="muted small">Hasil pemeriksaan akan muncul di sini.</p></div>
+</section>
+<div class="writer-footer">
+<span aria-live="polite" id="saveStatus">Draf belum disimpan.</span>
+<div>
+<button class="button button-outline" id="saveDraftButton" type="button">Simpan Draf</button>
+<button class="button" id="submitNovelButton" type="submit">Kirim ke Editor</button>
+</div>
+</div>
+<p class="field-help">Data tersimpan di browser ini (localStorage). Pengajuan akan muncul di Panel Editor selama halaman dibuka dari website dengan alamat asal yang sama.</p>
+</form>
+<section aria-labelledby="myWorksTitle" class="my-work-panel" id="myWorksSection">
+<div class="section-heading">
+<div><p class="eyebrow">WORKSPACE</p><h2 id="myWorksTitle">Karyaku</h2><p class="muted small">Pantau draf dan status naskah yang sudah dikirim.</p></div>
+<span class="soft-tag" id="myNovelCount">0 karya</span>
+</div>
+<div class="my-novels-list" id="myNovelsList"><p class="empty-state">Belum ada karya. Mulai tulis novel pertamamu.</p></div>
+</section>
+
+</section>
+</div>
+    </main>
+  </div>
+</body>
+</html>

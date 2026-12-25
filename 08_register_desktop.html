@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daftar - Ruang Kata</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="register">
+<header>
+  <div class="menu"><span></span><span></span><span></span></div>
+  <a class="logo serif" href="02_jelajahi_desktop.html">Ruang Kata<small>YOUR LITERARY SPACE</small></a>
+  <div class="welcome"><small>SELAMAT DATANG DI RUANG KATA</small><b>Temukan cerita berikutnya.</b></div>
+  <div class="search-top">⌕ <input id="searchTop" type="search" placeholder="Cari novel atau penulis..."></div>
+  <a class="btn top" href="07_login_desktop.html">Masuk</a>
+</header>
+<div class="wrap">
+  <div class="card daftar">
+    <div class="brand serif">Ruang Kata</div>
+    <div class="kicker">MULAI PERJALANAN LITERASIMU</div>
+    <h1 class="serif">Buat akun baru</h1>
+    <p class="desc">Bergabung untuk membaca, menulis, dan berdiskusi.</p>
+    <form id="registerForm" action="07_login_desktop.html" novalidate>
+      <label for="nama">Nama lengkap</label>
+      <input id="nama" type="text" placeholder="Nama yang akan ditampilkan">
+      <label for="email">Email</label>
+      <input id="email" type="email" placeholder="nama@email.com">
+      <label for="pw">Kata sandi</label>
+      <input id="pw" type="password" placeholder="Minimal 8 karakter">
+      <label for="pw2">Konfirmasi kata sandi</label>
+      <input id="pw2" type="password" placeholder="Ulangi kata sandi">
+      <div class="role-title">Saya ingin bergabung sebagai</div>
+      <div class="roles-pick">
+        <label class="role"><input type="radio" name="role" value="pembaca" checked><span>Pembaca</span></label>
+        <label class="role"><input type="radio" name="role" value="penulis"><span>Penulis</span></label>
+      </div>
+      <p class="form-message" id="formMessage" hidden></p>
+      <button class="btn" type="submit">Buat akun</button>
+      <a class="reg" href="07_login_desktop.html">Sudah punya akun? Masuk</a>
+    </form>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

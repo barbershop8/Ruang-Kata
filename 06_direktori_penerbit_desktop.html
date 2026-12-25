@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direktori Penerbit - Ruang Kata</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style-06.css">
+<script src="script-06.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <button type="button" class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer">☰</button>
+  <a class="brand" href="01_beranda_desktop.html">Ruang Kata<small>YOUR LITERARY SPACE</small></a>
+  <p class="welcome"><small>SELAMAT DATANG DI RUANG KATA</small><strong>Temukan cerita berikutnya.</strong></p>
+  <a class="btn masuk" href="07_login_desktop.html">Masuk</a>
+  <nav class="drawer" id="drawer" aria-label="Menu utama" hidden>
+    <a href="01_beranda_desktop.html">Beranda</a>
+    <a href="02_jelajahi_desktop.html">Jelajahi Cerita</a>
+    <a href="03_reader_desktop.html">Baca Cerita</a><a href="04_writing_studio_desktop.html">Writing Studio</a>
+    <a href="06_direktori_penerbit_desktop.html" aria-current="page">Direktori Penerbit</a>
+    <a href="09-forum-lomba.html">Forum &amp; Lomba</a>
+  </nav>
+</header>
+
+<main>
+  <header class="intro">
+    <p class="eyebrow">PENERBIT &amp; NASKAH</p>
+    <h1>Temukan Penerbit</h1>
+    <p>Pilih mitra penerbit dan pelajari syarat pengiriman naskah.</p>
+  </header>
+
+  <section class="alur" aria-labelledby="alurTitle">
+    <p class="eyebrow">BAGAIMANA PROSESNYA?</p>
+    <h2 id="alurTitle">Dari naskah sampai peluang terbit</h2>
+    <ol>
+      <li><span aria-hidden="true">01</span><h3>Pilih penerbit</h3><p>Cari penerbit yang sesuai dengan genre naskahmu.</p></li>
+      <li><span aria-hidden="true">02</span><h3>Kirim pengajuan</h3><p>Lengkapi sinopsis dan contoh bab sesuai syarat.</p></li>
+      <li><span aria-hidden="true">03</span><h3>Evaluasi penerbit</h3><p>Naskah ditinjau sebelum ada keputusan lanjutan.</p></li>
+      <li><span aria-hidden="true">04</span><h3>Sepakati terbit</h3><p>Diskusikan hak dan ketentuan sebelum diterbitkan.</p></li>
+    </ol>
+  </section>
+
+  <section class="direktori" aria-labelledby="dirTitle">
+    <p class="eyebrow">MITRA PENERBIT</p>
+    <h2 id="dirTitle">Direktori Penerbit</h2>
+    <div class="kartu">
+      <article class="penerbit">
+        <div class="nama">
+          <span class="logo" aria-hidden="true">A</span>
+          <div><h3>Penerbit Aksara</h3><span class="badge">Menerima naskah</span></div>
+        </div>
+        <p>Fiksi, drama, dan karya sastra dari penulis Indonesia.</p>
+        <p class="syarat-singkat">Kirim sinopsis dan tiga bab pertama.</p>
+        <button type="button" class="btn" id="syaratBtn" aria-expanded="false" aria-controls="syarat">Lihat persyaratan</button>
+        <ul id="syarat" hidden>
+          <li>Sinopsis maksimal 2 halaman</li>
+          <li>Tiga bab pertama</li>
+          <li>Biodata singkat penulis</li>
+        </ul>
+      </article>
+      <aside class="jalur" aria-labelledby="jalurTitle">
+        <p class="eyebrow">KOLABORASI PENERBIT</p>
+        <h3 id="jalurTitle">Jalur Ruang Kata × Penerbit</h3>
+        <p>Karya yang lolos kurasi editor dapat diteruskan kepada mitra penerbit.</p>
+        <p>Keputusan terbit tetap mengikuti penilaian dan ketentuan masing-masing penerbit.</p>
+        <p class="catatan">Status pengajuan dapat berbeda pada setiap penerbit.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+</body>
+</html>

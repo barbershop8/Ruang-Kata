@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Panel Editor Ruang Kata untuk meninjau dan mengelola naskah.">
+  <title>Ruang Kata - Panel Editor</title>
+  <link rel="stylesheet" href="style nipah.css">
+  <link rel="stylesheet" href="style-05.css">
+  <script src="script-05.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+<a class="brand" href="09-forum-lomba.html">Ruang Kata<span>.</span></a>
+<p class="side-label">YOUR LITERARY SPACE</p>
+<nav aria-label="Navigasi utama">
+<a href="09-forum-lomba.html#forum">☷ Forum Penulis</a>
+<a href="09-forum-lomba.html#lomba">✧ Lomba Menulis</a>
+<a href="04_writing_studio_desktop.html#studio">✎ Tulis &amp; Koreksi</a>
+<a href="05-panel-editor.html#editor" class="active" aria-current="page">✓ Panel Editor</a>
+</nav>
+<div class="side-bottom">
+<p class="quote">“Setiap cerita punya dunia. Setiap penulis punya suara.”</p>
+<div class="user"><span class="avatar">ED</span><div><b>Editor Demo</b><small>Tim Redaksi</small></div></div>
+</div>
+</aside>
+    <main class="main">
+      <header class="topbar">
+        <div><small>RUANG REDAKSI</small><strong>Panel Editor</strong></div>
+        <span class="top-tag">Panel Editor</span>
+      </header>
+      <div id="page-05" class="rk-page rk-page--05">
+<section class="page-section" id="editor">
+<div class="section-heading">
+<p class="eyebrow">RUANG REDAKSI</p>
+<h1>Antrean Editor</h1>
+<p class="muted">Baca naskah, berikan catatan, dan tentukan status karya sebelum ditampilkan.</p>
+</div>
+<div class="stats-row">
+<div class="stat-card"><span>Menunggu</span><strong id="waitingCount">2</strong></div>
+<div class="stat-card"><span>Disetujui</span><strong id="approvedCount">1</strong></div>
+<div class="stat-card"><span>Perlu revisi</span><strong id="revisionCount">0</strong></div>
+</div>
+<div class="editor-layout">
+<section class="queue-panel">
+<div class="panel-heading"><div><h2>Daftar naskah</h2><p class="muted">Pilih salah satu karya untuk diperiksa.</p></div><select id="statusFilter"><option value="all">Semua status</option><option value="Menunggu">Menunggu</option><option value="Disetujui">Disetujui</option><option value="Revisi">Perlu revisi</option></select></div>
+<div class="manuscript-queue" id="manuscriptQueue"></div>
+</section>
+<section class="review-panel">
+<div class="review-header"><span class="eyebrow">DETAIL NASKAH</span><span class="status waiting" id="detailStatus">Menunggu</span></div>
+<h2 id="detailTitle">Senja di Ujung Kota</h2>
+<p class="muted" id="detailAuthor">Oleh: Nara Putri · Drama</p>
+<div class="manuscript-preview" id="manuscriptText">Sore itu, hujan turun ketika Alya kembali ke rumah lamanya. Ia menemukan sebuah kotak kecil di atas meja. Di dalamnya ada surat yang belum pernah ia baca.</div>
+<form id="reviewForm">
+<label for="editorNote">Catatan editor</label>
+<textarea id="editorNote" placeholder="Tulis saran atau bagian yang perlu diperbaiki..." rows="5"></textarea>
+<div class="review-actions">
+<button class="button button-light" id="requestRevision" type="button">Minta revisi</button>
+<button class="button" id="approveWork" type="button">Setujui karya</button>
+</div>
+</form>
+<p class="field-help" id="reviewMessage">Pilih keputusan setelah membaca naskah.</p>
+</section>
+</div>
+<section class="admin-section">
+<div class="section-heading">
+<p class="eyebrow">HAK ADMIN FORUM</p>
+<h2>Kelola Forum &amp; Lomba</h2>
+<p class="muted">Bagian ini digunakan untuk mengatur informasi lomba dan diskusi komunitas.</p>
+</div>
+<div class="admin-grid">
+<form class="form-card" id="adminContestForm">
+<h3>Terbitkan lomba baru</h3>
+<label for="adminTitle">Nama lomba</label><input id="adminTitle" placeholder="Nama lomba menulis" required=""/>
+<label for="adminCategory">Kategori</label><input id="adminCategory" placeholder="Cerpen / Puisi / Novel mini" required=""/>
+<label for="adminDescription">Deskripsi</label><textarea id="adminDescription" required="" rows="3"></textarea>
+<label for="adminDeadline">Batas pengumpulan</label><input id="adminDeadline" required="" type="date"/>
+<label for="adminTheme">Tema lomba</label><input id="adminTheme" required=""/>
+<label for="adminFormat">Format karya</label><input id="adminFormat" placeholder="Misalnya: 1.000 kata" required=""/>
+<button class="button button-wide">Terbitkan lomba</button>
+</form>
+<div class="admin-side">
+<div class="form-card"><h3>Usulan lomba</h3><p class="muted small">Usulan dari pembaca menunggu pemeriksaan editor.</p><div id="suggestionQueue"><p class="empty-state">Belum ada usulan baru.</p></div></div>
+<div class="form-card"><h3>Lomba yang dikelola</h3><div id="managedContests"><p class="muted">Belum ada lomba tambahan.</p></div></div>
+<div class="form-card"><h3>Moderasi diskusi</h3><p class="muted small">Periksa topik yang tampil di forum.</p><div id="moderationList"><p class="muted">Belum ada laporan diskusi.</p></div></div>
+</div>
+</div>
+</section>
+
+</section>
+</div>
+    </main>
+  </div>
+</body>
+</html>
